@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper - NoxLevel Games</title>
+   <link rel="stylesheet" href="jogo11.css">
+   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+   
+</head>
+<body>
+    <div class="container">
+        <h1>Minesweeper</h1>
+             <div class="game-description">
+            <h3>Como Jogar:</h3>
+            <p><strong>Objetivo:</strong> Revelar todas as células sem detonar as minas.</p>
+            <ul>
+                <li>🖱️ <strong>Clique Esquerdo:</strong> Revela a célula</li>
+                <li>🚩 <strong>Clique Direito:</strong> Coloca/remove bandeira</li>
+                <li>🔢 <strong>Números:</strong> Mostram minas vizinhas</li>
+                <li>💡 <strong>Dica:</strong> Use o botão quando precisar de ajuda</li>
+            </ul>
+            <p><strong>Dica:</strong> Use os números para deduzir onde estão as minas!</p>
+        </div>
+        <div class="game-info">
+            <div id="mines-count">Minas: 15</div>
+            <div id="timer">Tempo: 0s</div>
+            <div id="flags">Bandeiras: 0</div>
+        </div>
+        <div class="board" id="board"></div>
+        <div class="controls">
+            <button id="reset">Novo Jogo</button>
+            <button id="hint">Dica</button>
+        </div>
+    </div>
+    
+    <div id="game-over" class="game-over hidden">
+        <h2 id="game-result">Você Venceu!</h2>
+        <button id="play-again">Jogar Novamente</button>
+    </div>
+
+    <script src="jogo11.js">
+       
+    </script>
+</body>
+</html>

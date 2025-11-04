@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nonogram - NoxLevel Games</title>
+    <link rel="stylesheet" href="jogo16.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>Nonogram</h1>
+        <div class="game-info">
+            <div id="puzzle-number">Quebra-cabeça: 1/5</div>
+            <div id="timer">Tempo: 0s</div>
+            <div id="mistakes">Erros: 0</div>
+        </div>
+        
+        <div class="nonogram-container">
+            <div class="col-clues" id="col-clues"></div>
+            <div class="clues">
+                <div class="row-clues" id="row-clues"></div>
+                <div class="nonogram-grid" id="nonogram-grid"></div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="start">Novo Quebra-cabeça</button>
+            <button id="check">Verificar</button>
+            <button id="hint">Dica</button>
+        </div>
+        
+        <div class="mode-selector">
+            <button id="fill-mode" class="active">Modo Preencher</button>
+            <button id="cross-mode">Modo Cruzar</button>
+        </div>
+        
+        <div class="instructions">
+            <p>Use as dicas nas laterais para descobrir quais células devem ser preenchidas.</p>
+            <p>Clique com o botão esquerdo para preencher, direito para marcar com X.</p>
+        </div>
+    </div>
+    
+    <div id="game-over" class="game-over hidden">
+        <h2 id="game-result">Parabéns!</h2>
+        <p id="final-score">Você completou o quebra-cabeça em 0 segundos!</p>
+        <button id="play-again">Próximo Quebra-cabeça</button>
+    </div>
+
+    <div id="hint-display" class="hint-display hidden"></div>
+
+    <script src="jogo16.js"></script>
+</body>
+</html>

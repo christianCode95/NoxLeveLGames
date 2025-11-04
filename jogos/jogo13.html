@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>NoxLevel Games - Jogo de Damas</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="jogo13.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">NG</div>
+                <h1>Jogo de Damas</h1>
+                <a href="index.html" class="back-btn">Voltar</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="game-container">
+                <h2 class="game-title">O clássico jogo de damas para dois jogadores</h2>
+                <div class="game-info">
+                    <div class="current-player">Vez: <span id="current-player">Jogador (Pretas)</span></div>
+                    <div class="captured">Peças Capturadas: <span id="captured">Jogador: 0 | Computador: 0</span></div>
+                </div>
+                <div class="checkers-board" id="checkers-board"></div>
+                <div class="instructions">
+                    <p>Clique em uma peça para selecioná-la, depois clique em uma casa destacada para movê-la.</p>
+                </div>
+                <div class="controls">
+                    <button id="new-game">Novo Jogo</button>
+                    <button id="hint">Dica</button>
+                    <button id="undo">Desfazer</button>
+                </div>
+                <div class="message" id="message"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 NoxLevel Games. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="jogo13.js">
+        
+    </script>
+</body>
+
+</html>

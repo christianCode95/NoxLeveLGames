@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+
+.nonogram-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.nonogram-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 40px);
+    grid-gap: 1px;
+    margin: 0 auto;
+    border: 2px solid #2c3e50;
+    background-color: #2c3e50;
+}
+
+.cell {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.cell.filled {
+    background-color: #2c3e50;
+}
+
+.cell.crossed {
+    background-color: white;
+    position: relative;
+}
+
+.cell.crossed::before,
+.cell.crossed::after {
+    content: '';
+    position: absolute;
+    width: 80%;
+    height: 2px;
+    background-color: #e74c3c;
+    top: 50%;
+    left: 10%;
+}
+
+.cell.crossed::before {
+    transform: rotate(45deg);
+}
+
+.cell.crossed::after {
+    transform: rotate(-45deg);
+}
+
+.clues {
+    display: flex;
+    margin-top: 20px;
+}
+
+.row-clues {
+    display: flex;
+    flex-direction: column;
+    margin-right: 10px;
+}
+
+.col-clues {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.clue {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.row-clue {
+    width: 100px;
+    height: 40px;
+    justify-content: flex-end;
+    padding-right: 10px;
+}
+
+.col-clue {
+    width: 40px;
+    height: 30px;
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin: 0 10px;
+}
+
+button:hover {
+    background-color: #1a2530;
+}
+
+.mode-selector {
+    margin-top: 10px;
+}
+
+.mode-selector button {
+    background-color: #7f8c8d;
+}
+
+.mode-selector button.active {
+    background-color: #2c3e50;
+}
+
+.instructions {
+    margin-top: 20px;
+    font-size: 1rem;
+    color: #7f8c8d;
+}
+
+.game-over {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 100;
+}
+
+.game-over h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+.hint-display {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(44, 62, 80, 0.95);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    z-index: 1000;
+    max-width: 80%;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+    font-size: 1.1rem;
+    line-height: 1.5;
+    border: 3px solid #3498db;
+}
+
+.hint-display.hidden {
+    display: none;
+}

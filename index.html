@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>NoxLevel Games: lista de jogos para escolher</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <div class="animated-background">
+        <div class="particles" id="particles-container"></div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="Logo">
+                    <img src="Logo.png" alt="Logo">
+                </div>
+                <h1>NoxLevel Games</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <nav class="genre-nav">
+                <ul class="genre-list">
+                    <li class="genre-item active" data-filter="Todos">
+                        <i class="fas fa-grip"></i>
+                        <span>Todos</span>
+                    </li>
+                    <li class="genre-item" data-filter="Ação">
+                        <i class="fas fa-bolt"></i>
+                        <span>Ação</span>
+                    </li>
+                    <li class="genre-item" data-filter="Aventura">
+                        <i class="fas fa-scroll"></i>
+                        <span>Aventura</span>
+                    </li>
+                    <li class="genre-item" data-filter="Puzzle">
+                        <i class="fas fa-puzzle-piece"></i>
+                        <span>Puzzle</span>
+                    </li>
+                    <li class="genre-item" data-filter="Estratégia">
+                        <i class="fas fa-chess-king"></i>
+                        <span>Estratégia</span>
+                    </li>
+                    <li class="genre-item" data-filter="Arcade">
+                        <i class="fas fa-gamepad"></i>
+                        <span>Arcade</span>
+                    </li>
+                    <li class="genre-item" data-filter="Memória">
+                        <i class="fas fa-brain"></i>
+                        <span>Memória</span>
+                    </li>
+                    <li class="genre-item" data-filter="Palavras">
+                        <i class="fas fa-font"></i>
+                        <span>Palavras</span>
+                    </li>
+                    <li class="genre-item" data-filter="Lógica">
+                        <i class="fas fa-microchip"></i>
+                        <span>Lógica</span>
+                    </li>
+                    <li class="genre-item" data-filter="Cartas">
+                        <i class="fas fa-heart"></i>
+                        <span>Cartas</span>
+                    </li>
+                    <li class="genre-item" data-filter="Tabuleiro">
+                        <i class="fas fa-chess-board"></i>
+                        <span>Tabuleiro</span>
+                    </li>
+                    <li class="genre-item" data-filter="Esportes">
+                        <i class="fas fa-futbol"></i>
+                        <span>Esportes</span>
+                    </li>
+                    <li class="genre-item" data-filter="Mistério">
+                        <i class="fas fa-user-secret"></i>
+                        <span>Mistério</span>
+                    </li>
+                </ul>
+            </nav>
+            <h2>Escolha um jogo para jogar</h2>
+
+            <div class="game-list">
+                <div class="game-item" data-genre="Puzzle">
+                    <a href="/jogos/jogo1.html">
+                        <img src="/img/prancheta friv-9.png" alt="Quebra-Cabeça Deslizante" class="game-image">
+                        <div class="game-info">
+                            <h3>Quebra-Cabeça Deslizante</h3>
+                            <p class="game-description">Organize os números em ordem sequencial neste desafio clássico.
+                            </p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-puzzle-piece"></i> Puzzle</span>
+                                <span><i class="fas fa-star"></i> 4.8</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Memória">
+                    <a href="/jogos/jogo2.html">
+                        <img src="/img/prancheta friv-1.png" alt="Jogo da Memória" class="game-image">
+                        <div class="game-info">
+                            <h3>Jogo da Memória</h3>
+                            <p class="game-description">Encontre os pares correspondentes e teste sua memória.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-brain"></i> Memória</span>
+                                <span><i class="fas fa-star"></i> 4.5</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Estratégia">
+                    <a href="/jogos/jogo3.html">
+                        <img src="/img/prancheta friv-2.png" alt="Jogo da Velha" class="game-image">
+                        <div class="game-info">
+                            <h3>Jogo da Velha</h3>
+                            <p class="game-description">O clássico jogo de estratégia para dois jogadores.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-times"></i> Estratégia</span>
+                                <span><i class="fas fa-star"></i> 4.3</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Arcade">
+                    <a href="/jogos/jogo4.html">
+                        <img src="/img/prancheta friv-12.png" alt="Snake Game" class="game-image">
+                        <div class="game-info">
+                            <h3>Snake Game</h3>
+                            <p class="game-description">Controle a cobrinha e coma as maçãs sem bater em si mesmo.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-gamepad"></i> Arcade</span>
+                                <span><i class="fas fa-star"></i> 4.7</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Palavras">
+                    <a href="/jogos/jogo5.html">
+                        <img src="/img/prancheta friv-4.png" alt="Jogo da Forca" class="game-image">
+                        <div class="game-info">
+                            <h3>Jogo da Forca</h3>
+                            <p class="game-description">Adivinhe a palavra antes que o boneco seja enforcado.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-font"></i> Palavras</span>
+                                <span><i class="fas fa-star"></i> 4.6</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Lógica">
+                    <a href="/jogos/jogo6.html">
+                        <img src="/img/prancheta friv-3.png" alt="Sudoku Clássico" class="game-image">
+                        <div class="game-info">
+                            <h3>Sudoku Clássico</h3>
+                            <p class="game-description">Preencha a grade 9x9 com números sem repetições.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-microchip"></i> Lógica</span>
+                                <span><i class="fas fa-star"></i> 4.4</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Ação">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/e74c3c/ffffff?text=Acao_Shooter" alt="Fúria Urbana"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Fúria Urbana</h3>
+                        <p class="game-description">Um jogo de tiro frenético com muita adrenalina nas ruas da cidade.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-bolt"></i> Ação</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Ação">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/c0392b/ffffff?text=Acao" alt="Impacto Rápido"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Impacto Rápido</h3>
+                        <p class="game-description">Um jogo de tiro frenético com muita ação.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-bolt"></i> Ação</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Ação">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/9b59b6/ffffff?text=Hack_and_Slash" alt="Blade Rush"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Blade Rush</h3>
+                        <p class="game-description">Combate corpo a corpo intenso e rápido contra hordas de inimigos.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-bolt"></i> Ação</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Aventura">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/2980b9/ffffff?text=Aventura" alt="Jornada do Herói"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Jornada do Herói</h3>
+                        <p class="game-description">Embarque em uma épica aventura de fantasia.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-scroll"></i> Aventura</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Aventura">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/3498db/ffffff?text=Exploracao" alt="Templo Perdido"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Templo Perdido</h3>
+                        <p class="game-description">Explore ruínas antigas e descubra segredos milenares.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-scroll"></i> Aventura</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Aventura">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/1abc9c/ffffff?text=Mundo_Aberto" alt="Mundo Aberto"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Mundo Aberto</h3>
+                        <p class="game-description">Um vasto mundo para explorar, construir e criar sua própria história.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-scroll"></i> Aventura</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Puzzle">
+                    <a href="/jogos/jogo11.html">
+                        <img src="/img/prancheta friv-8.png" alt="Minesweeper" class="game-image">
+                        <div class="game-info">
+                            <h3>Minesweeper</h3>
+                            <p class="game-description">Encontre as minas sem detoná-las.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-puzzle-piece"></i> Puzzle</span>
+                                <span><i class="fas fa-star"></i> 4.5</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Puzzle">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/f1c40f/ffffff?text=Blocos" alt="Blocos Rígidos"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Blocos Rígidos</h3>
+                        <p class="game-description">Gire e encaixe blocos para limpar as linhas neste clássico desafiador.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-puzzle-piece"></i> Puzzle</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Estratégia">
+                    <a href="/jogos/jogo13.html">
+                        <img src="/img/prancheta friv-5.png" alt="Damas" class="game-image">
+                        <div class="game-info">
+                            <h3>Damas</h3>
+                            <p class="game-description">O clássico jogo de tabuleiro de estratégia de movimento.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-times"></i> Estratégia</span>
+                                <span><i class="fas fa-star"></i> 4.6</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Estratégia">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/7f8c8d/ffffff?text=4X_Strategy" alt="Conquista Galáctica"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Conquista Galáctica</h3>
+                        <p class="game-description">Construa seu império, explore galáxias e aniquile seus inimigos.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-chess-king"></i> Estratégia</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Arcade">
+                    <a href="/jogos/jogo12.html">
+                        <img src="/img/prancheta friv-11.png" alt="Space Invaders" class="game-image">
+                        <div class="game-info">
+                            <h3>Space Invaders</h3>
+                            <p class="game-description">Proteja a Terra dos invasores alienígenas neste clássico atemporal.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-gamepad"></i> Arcade</span>
+                                <span><i class="fas fa-star"></i> 4.9</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="game-item" data-genre="Arcade">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/95a5a6/ffffff?text=Pinball" alt="Pinball Clássico"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Pinball Clássico</h3>
+                        <p class="game-description">Acerte os alvos e alcance a pontuação máxima neste jogo de reflexos.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-gamepad"></i> Arcade</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Memória">
+                    <a href="/jogos/jogo14.html">
+                        <img src="/img/prancheta friv-10.png" alt="Simon Diz" class="game-image">
+                        <div class="game-info">
+                            <h3>Simon Diz</h3>
+                            <p class="game-description">Repita a sequência de cores e sons.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-brain"></i> Memória</span>
+                                <span><i class="fas fa-star"></i> 4.7</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Memória">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/3498db/ffffff?text=Sequencia" alt="Sequência Mágica"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Sequência Mágica</h3>
+                        <p class="game-description">Um desafio de memória que exige atenção máxima à ordem dos elementos.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-brain"></i> Memória</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Palavras">
+                    <a href="/jogos/jogo9.html">
+                        <img src="/img/prancheta friv-3.png" alt="Caça-Palavras" class="game-image">
+                        <div class="game-info">
+                            <h3>Caça-Palavras</h3>
+                            <p class="game-description">Encontre todas as palavras escondidas na grade.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-font"></i> Palavras</span>
+                                <span><i class="fas fa-star"></i> 4.5</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Palavras">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/d35400/ffffff?text=Criptograma" alt="Criptograma Diário"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Criptograma Diário</h3>
+                        <p class="game-description">Decifre a mensagem secreta substituindo letras neste enigma diário.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-font"></i> Palavras</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Lógica">
+                    <a href="/jogos/jogos16.html">
+                        <img src="/img/prancheta friv-7.png" alt="Nonogram" class="game-image">
+                        <div class="game-info">
+                            <h3>Nonogram</h3>
+                            <p class="game-description">Resolva quebra-cabeças de lógica de imagem.</p>
+                            <div class="game-meta">
+                                <span><i class="fas fa-microchip"></i> Lógica</span>
+                                <span><i class="fas fa-star"></i> 4.6</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="game-item" data-genre="Lógica">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/2c3e50/ffffff?text=Hanoi" alt="Torres de Hanói"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Torres de Hanói</h3>
+                        <p class="game-description">Mova os discos entre as hastes seguindo as regras da lógica.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-microchip"></i> Lógica</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Cartas">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/e74c3c/ffffff?text=Cartas" alt="Poker Simples"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Poker Simples</h3>
+                        <p class="game-description">Um jogo de poker de 5 cartas contra o computador.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-heart"></i> Cartas</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Cartas">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/c0392b/ffffff?text=Paciencia" alt="Paciência"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Paciência</h3>
+                        <p class="game-description">O clássico jogo de cartas para um jogador.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-heart"></i> Cartas</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Cartas">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/27ae60/ffffff?text=Blackjack" alt="Vinte-e-Um"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Vinte-e-Um</h3>
+                        <p class="game-description">Chegue a 21 pontos sem ultrapassar para vencer a mesa.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-heart"></i> Cartas</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Tabuleiro">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/34495e/ffffff?text=Batalha_Naval" alt="Batalha Naval"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Batalha Naval</h3>
+                        <p class="game-description">Afunde a frota inimiga no tabuleiro.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-chess-board"></i> Tabuleiro</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Tabuleiro">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/1abc9c/ffffff?text=Ludo" alt="Ludo Online"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Ludo Online</h3>
+                        <p class="game-description">O clássico jogo de corrida de peças com dados.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-circle"></i> Tabuleiro</span>
+                            <span><i class="fas fa-star"></i> 4.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Tabuleiro">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/95a5a6/ffffff?text=Xadrez" alt="Xadrez Rápido"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Xadrez Rápido</h3>
+                        <p class="game-description">O jogo da realeza, agora em partidas dinâmicas e rápidas.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-chess-board"></i> Tabuleiro</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Esportes">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/27ae60/ffffff?text=Esportes" alt="Futebol de Botão"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Futebol de Botão</h3>
+                        <p class="game-description">Marque gols e vença o campeonato com seu time.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-futbol"></i> Esportes</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Esportes">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/34495e/ffffff?text=Basquete" alt="Basquete de Rua"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Basquete de Rua</h3>
+                        <p class="game-description">Dribles e enterradas em um jogo de basquete arcade 3x3.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-futbol"></i> Esportes</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Esportes">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/e67e22/ffffff?text=Corrida" alt="Corrida Radical"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Corrida Radical</h3>
+                        <p class="game-description">Acelere em pistas perigosas e use atalhos para vencer a competição.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-futbol"></i> Esportes</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Mistério">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/7f8c8d/ffffff?text=Misterio" alt="Caso Fechado"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Caso Fechado</h3>
+                        <p class="game-description">Investigue pistas e desvende um assassinato misterioso.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-user-secret"></i> Mistério</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Mistério">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/34495e/ffffff?text=Detetive" alt="A Testemunha"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>A Testemunha</h3>
+                        <p class="game-description">Interrogue suspeitos e colete evidências para encontrar o culpado.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-user-secret"></i> Mistério</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-item" data-genre="Mistério">
+                    <div class="coming-soon">
+                        <i class="fas fa-tools"></i>
+                        <p>Em Desenvolvimento</p>
+                    </div>
+                    <img src="https://placehold.co/300x180/9b59b6/ffffff?text=Fuga" alt="Sala de Fuga"
+                        class="game-image">
+                    <div class="game-info">
+                        <h3>Sala de Fuga</h3>
+                        <p class="game-description">Resolva enigmas complexos para escapar da sala antes que o tempo acabe.</p>
+                        <div class="game-meta">
+                            <span><i class="fas fa-user-secret"></i> Mistério</span>
+                            <span><i class="far fa-star"></i> Em breve</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 NoxLevel Games. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

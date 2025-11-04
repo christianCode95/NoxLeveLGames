@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simon Diz - NoxLevel Games</title>
+    <link rel="stylesheet" href="jogo14.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>Simon Diz</h1>
+        <div class="game-info">
+            <div id="round">Rodada: 1</div>
+            <div id="status">Aguardando início...</div>
+            <div id="high-score">Recorde: 0</div>
+        </div>
+        
+        <div class="simon-container" style="position: relative; width: 400px; height: 400px; margin: 0 auto;">
+            <div class="simon-board">
+                <div class="color-button" id="green"></div>
+                <div class="color-button" id="red"></div>
+                <div class="color-button" id="yellow"></div>
+                <div class="color-button" id="blue"></div>
+            </div>
+            <div class="center-circle">
+                <div id="center-text">SIMON</div>
+                <div id="center-score">0</div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="start">Iniciar Jogo</button>
+            <button id="strict">Modo Restrito: OFF</button>
+        </div>
+        
+        <div class="difficulty">
+            <button id="easy" class="active">Fácil</button>
+            <button id="medium">Médio</button>
+            <button id="hard">Difícil</button>
+        </div>
+    </div>
+    
+    <div id="game-over" class="game-over hidden">
+        <h2 id="game-result">Game Over!</h2>
+        <p id="final-score">Você chegou à rodada: 0</p>
+        <button id="play-again">Jogar Novamente</button>
+    </div>
+
+    <script src="jogo14.js"></script>
+</body>
+</html>

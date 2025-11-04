@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória - NoxLevel Games</title>
+    <link rel="stylesheet" type="text/css" media="screen" href="jogo2.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Jogo da Memória</h1>
+        <p>Encontre os pares correspondentes</p>
+    </header>
+    
+    <div class="container">
+        <div class="game-info">
+            <div>Jogadas: <span id="moves">0</span></div>
+            <div>Pares: <span id="pairs">0</span>/8</div>
+        </div>
+        
+        <div class="memory-game" id="memory-game"></div>
+        
+        <div class="message" id="message"></div>
+        
+        <div class="controls">
+            <button id="reset-btn">Novo Jogo</button>
+        </div>
+    </div>
+    
+    <button class="back-btn" onclick="window.location.href='index.html'">Voltar para a Lista</button>
+
+    <script src="jogo2.js">
+    
+    </script>
+</body>
+</html>

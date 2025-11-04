@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - NoxLevel Games</title>
+   <link rel="stylesheet" href="jogo4.css">
+   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Snake Game</h1>
+        <p>Controle a cobrinha e coma a maçã sem bater nas paredes ou em si mesma</p>
+    </header>
+    
+    <div class="container">
+        <div class="game-info">
+            <div>Pontuação: <span id="score">0</span></div>
+            <div>Recorde: <span id="high-score">0</span></div>
+            <div>Velocidade: <span id="speed">10</span></div>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="game-canvas" width="400" height="400"></canvas>
+            
+            <div class="mobile-controls">
+                <button class="up-btn">↑</button>
+                <button class="left-btn">←</button>
+                <button class="right-btn">→</button>
+                <button class="down-btn">↓</button>
+            </div>
+            
+            <div class="instructions">
+                <p>Use as setas do teclado para controlar a cobrinha</p>
+                <p>Pressione Espaço para pausar/continuar</p>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="start-btn">Iniciar</button>
+            <button id="pause-btn">Pausar</button>
+            <button id="reset-btn">Reiniciar</button>
+        </div>
+        
+        <div class="game-over" id="game-over">
+            <h2>Game Over!</h2>
+            <p>Sua pontuação: <span id="final-score">0</span></p>
+            <p>Recorde: <span id="final-high-score">0</span></p>
+            <button id="restart-btn">Jogar Novamente</button>
+        </div>
+    </div>
+    
+    <button class="back-btn" onclick="window.location.href='index.html'">Voltar para a Lista</button>
+
+    <script src="jogo4.js">
+       
+    </script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.hint-btn {
+  background: #f39c12 !important;
+  color: white !important;
+  border: none !important;
+}
+
+.hint-btn:hover {
+  background: #e67e22 !important;
+  transform: translateY(-2px);
+}
+
+.hint-btn:active {
+  transform: translateY(0);
+}
+
+.hint-btn:disabled {
+  background: #bdc3c7 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+  color: #00ffff;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #a0e7ff;
+}
+
+.game-container {
+  position: relative;
+  margin: 0 auto;
+  width: 600px;
+  height: 600px;
+  background-color: #000;
+  border: 3px solid #00ffff;
+  border-radius: 5px;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  background-color: #000;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  border: 1px solid #00ffff;
+}
+
+.controls div {
+  flex: 1;
+  padding: 0 10px;
+}
+
+.controls h3 {
+  color: #00ffff;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.controls p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+  color: #a0e7ff;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  border: 1px solid #00ffff;
+}
+
+.stat {
+  text-align: center;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00ffff;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: #a0e7ff;
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  background: linear-gradient(to bottom, #00a2ff, #0066ff);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 0 #0044cc;
+}
+
+button:hover {
+  background: linear-gradient(to bottom, #00b3ff, #0077ff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #0044cc;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #0044cc;
+}
+
+.mobile-controls {
+  display: none;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+.mobile-btn {
+  padding: 15px 25px;
+  font-size: 1.2rem;
+  background-color: rgba(0, 150, 255, 0.7);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.game-over {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  display: none;
+}
+
+.game-over h2 {
+  font-size: 3rem;
+  color: #ff3366;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #ff3366;
+}
+
+.game-over p {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #00ffff;
+}
+
+.instructions {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  border: 1px solid #00ffff;
+  text-align: left;
+}
+
+.instructions h3 {
+  color: #00ffff;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.instructions ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.instructions li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.instructions li:before {
+  content: "▶";
+  position: absolute;
+  left: 0;
+  color: #00ffff;
+}
+
+@media (max-width: 650px) {
+  .game-container {
+    width: 100%;
+    height: 400px;
+  }
+
+  .mobile-controls {
+    display: flex;
+  }
+
+  .controls {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}

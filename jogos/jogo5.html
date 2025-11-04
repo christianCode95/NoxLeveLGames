@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>NoxLevel Games - Jogo da Forca</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="jogo5.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">NG</div>
+                <h1>NoxLevel Games - Jogo da Forca</h1>
+            </div>
+        </div>
+    </header>
+    
+    <main class="main-content">
+        <div class="container">
+            <div class="game-container">
+                <div class="game-info">
+                    <div class="hangman-container">
+                        <div class="hangman-drawing">
+                            <div class="hangman-part" id="base"></div>
+                            <div class="hangman-part" id="post"></div>
+                            <div class="hangman-part" id="top"></div>
+                            <div class="hangman-part" id="rope"></div>
+                            <div class="hangman-part" id="head"></div>
+                            <div class="hangman-part" id="body"></div>
+                            <div class="hangman-part" id="left-arm"></div>
+                            <div class="hangman-part" id="right-arm"></div>
+                            <div class="hangman-part" id="left-leg"></div>
+                            <div class="hangman-part" id="right-leg"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="category" id="category">Categoria: </div>
+                    
+                    <div class="word-display" id="word-display">
+                        <!-- As letras serão inseridas aqui via JavaScript -->
+                    </div>
+                    
+                    <div class="message" id="message"></div>
+                    
+                    <div class="keyboard" id="keyboard">
+                        <!-- Teclado será gerado via JavaScript -->
+                    </div>
+                    
+                    <div class="game-controls">
+                        <button class="btn btn-primary" id="new-game">Novo Jogo</button>
+                        <button class="btn btn-secondary" id="hint">Dica</button>
+                        <a href="index.html" class="btn btn-secondary">Voltar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 NoxLevel Games. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="jogo5.js">
+       
+    </script>
+</body>
+</html>

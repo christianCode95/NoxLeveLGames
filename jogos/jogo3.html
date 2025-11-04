@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Velha - NoxLevel Games</title>
+    <link rel="stylesheet" type="text/css" media="screen" href="jogo3.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <h1>Jogo da Velha</h1>
+        <p>Jogue contra um amigo no clássico jogo da velha</p>
+    </header>
+    
+    <div class="container">
+        <div class="game-info">
+            <div>Jogador: <span id="current-player">X</span></div>
+            <div>Partidas: <span id="games-played">0</span></div>
+        </div>
+        
+        <div class="status" id="status"></div>
+        
+        <div class="tic-tac-toe" id="tic-tac-toe"></div>
+        
+        <div class="controls">
+            <button id="reset-btn">Novo Jogo</button>
+        </div>
+    </div>
+    
+    <button class="back-btn" onclick="window.location.href='index.html'">Voltar para a Lista</button>
+
+    <script src="jogo3.js">
+       
+    </script>
+</body>
+</html>

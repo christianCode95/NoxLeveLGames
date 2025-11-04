@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  text-align: center;
+}
+
+.hint-btn {
+  background: #f39c12 !important;
+  color: white !important;
+  border: none !important;
+}
+
+.hint-btn:hover {
+  background: #e67e22 !important;
+  transform: translateY(-2px);
+}
+
+.hint-btn:active {
+  transform: translateY(0);
+}
+
+.hint-btn:disabled {
+  background: #bdc3c7 !important;
+  cursor: not-allowed !important;
+  transform: none !important;
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.word-search-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.grid-container {
+  display: inline-block;
+}
+
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(15, 30px);
+  grid-gap: 2px;
+  margin: 0 auto 20px;
+  border: 2px solid #2c3e50;
+  padding: 10px;
+  background-color: white;
+}
+
+.cell {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #ecf0f1;
+  user-select: none;
+}
+
+.cell.selected {
+  background-color: #3498db;
+  color: white;
+}
+
+.cell.found {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.word-list {
+  text-align: left;
+  max-width: 200px;
+}
+
+.word-list h3 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.word-item {
+  padding: 5px;
+  cursor: pointer;
+}
+
+.word-item.found {
+  text-decoration: line-through;
+  color: #2ecc71;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 0 10px;
+}
+
+button:hover {
+  background-color: #1a2530;
+}
+
+.instructions {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #7f8c8d;
+}
+
+.game-over {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  z-index: 100;
+}
+
+.game-over h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+.difficulty {
+  margin-top: 20px;
+}
+
+.difficulty button {
+  background-color: #7f8c8d;
+}
+
+.difficulty button.active {
+  background-color: #2c3e50;
+}

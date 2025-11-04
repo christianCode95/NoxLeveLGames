@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caça-Palavras - NoxLevel Games</title>
+    <link rel="stylesheet" href="jogo9.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>Caça-Palavras</h1>
+        <div class="game-info">
+            <div id="words-found">Palavras Encontradas: 0/10</div>
+            <div id="timer">Tempo: 0s</div>
+        </div>
+        
+        <div class="word-search-container">
+            <div class="grid-container">
+                <div class="word-grid" id="word-grid"></div>
+            </div>
+            
+            <div class="word-list">
+                <h3>Palavras para encontrar:</h3>
+                <div id="words-container"></div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="start">Novo Jogo</button>
+            <button id="hint">Dica</button>
+            <button id="solve">Resolver</button>
+        </div>
+        
+        <div class="difficulty">
+            <button id="easy" class="active">Fácil</button>
+            <button id="medium">Médio</button>
+            <button id="hard">Difícil</button>
+        </div>
+        
+        <div class="instructions">
+            <p>Clique e arraste para selecionar palavras. Elas podem estar na horizontal, vertical ou diagonal.</p>
+        </div>
+    </div>
+    
+    <div id="game-over" class="game-over hidden">
+        <h2 id="game-result">Parabéns!</h2>
+        <p id="final-score">Você encontrou todas as palavras em 0 segundos!</p>
+        <button id="play-again">Jogar Novamente</button>
+    </div>
+
+    <script src="jogo9.js">
+        
+    </script>
+</body>
+</html>

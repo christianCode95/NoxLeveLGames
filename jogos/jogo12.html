@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Invaders - NoxLevel Games</title>
+   <link rel="stylesheet" href="jogo12.css">
+   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>SPACE INVADERS</h1>
+            <p class="subtitle">Proteja a Terra da invasão alienígena!</p>
+        </header>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-value" id="score">0</div>
+                <div class="stat-label">PONTUAÇÃO</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="lives">3</div>
+                <div class="stat-label">VIDAS</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value" id="level">1</div>
+                <div class="stat-label">NÍVEL</div>
+            </div>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="gameCanvas" width="600" height="600"></canvas>
+            <div class="game-over" id="gameOver">
+                <h2>FIM DE JOGO</h2>
+                <p>Sua pontuação: <span id="finalScore">0</span></p>
+                <button id="restartButton">JOGAR NOVAMENTE</button>
+            </div>
+        </div>
+        
+        <div class="mobile-controls">
+            <button class="mobile-btn" id="leftBtn">←</button>
+            <button class="mobile-btn" id="shootBtn">DISPARAR</button>
+            <button class="mobile-btn" id="rightBtn">→</button>
+        </div>
+        
+        <div class="buttons">
+            <button id="startButton">INICIAR JOGO</button>
+            <button id="pauseButton">PAUSAR</button>
+        </div>
+        
+        <div class="controls">
+            <div>
+                <h3>CONTROLES</h3>
+                <p>← → : Mover nave</p>
+                <p>ESPAÇO : Atirar</p>
+                <p>P : Pausar</p>
+            </div>
+            <div>
+                <h3>OBJETIVO</h3>
+                <p>Destrua todos os invasores</p>
+                <p>Evite os tiros inimigos</p>
+                <p>Proteja a Terra!</p>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>COMO JOGAR</h3>
+            <ul>
+                <li>Use as teclas de seta para mover sua nave para esquerda e direita</li>
+                <li>Pressione ESPAÇO para atirar nos invasores alienígenas</li>
+                <li>Destrua todos os invasores para avançar para o próximo nível</li>
+                <li>Evite ser atingido pelos tiros inimigos ou pelos próprios invasores</li>
+                <li>Você tem 3 vidas - use-as com sabedoria!</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="jogo12.js">
+     
+    </script>
+</body>
+</html>
